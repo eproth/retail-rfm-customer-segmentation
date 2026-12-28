@@ -1,5 +1,7 @@
 # retail-rfm-customer-segmentation
 
+![RFM dashboard](dashboard.png)
+
 **[View the interactive Tableau dashboard](https://public.tableau.com/views/rfm_customer_segmentation/Dashboard1)**
 
 ## Introduction
